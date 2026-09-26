@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useState } from "react";
 import Controls from "@/components/Controls";
+import CourseVideos from "@/components/CourseVideos";
 import LanguageToggle from "@/components/LanguageToggle";
 import Schools from "@/components/Schools";
 import SplitPane from "@/components/SplitPane";
@@ -260,6 +261,7 @@ export default function MapExplorer() {
           </div>
         </div>
       </div>
+      {!fullscreen && <CourseVideos active={provinceId != null} />}
     </div>
   );
 }

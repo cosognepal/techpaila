@@ -75,6 +75,16 @@ export type Messages = {
     noResults: string;
     noProgram: string;
   };
+  videos: {
+    title: string;
+    description: string;
+    watch: string;
+    dismiss: string;
+    modalTitle: string;
+    playerTitle: string;
+    openPlaylist: string;
+    close: string;
+  };
 };
 
 export const en: Messages = {
@@ -153,5 +163,16 @@ export const en: Messages = {
     tierNearby: "Within 30 km",
     noResults: "No schools found offering this program in your area.",
     noProgram: "Select a program to get started.",
+  },
+  videos: {
+    title: "Hear from technical education alumni",
+    description:
+      "Want to understand these courses better? Watch alumni share their experiences.",
+    watch: "Watch the videos",
+    dismiss: "Dismiss video suggestion",
+    modalTitle: "Alumni stories",
+    playerTitle: "Technical education alumni video playlist",
+    openPlaylist: "Open the full playlist on YouTube",
+    close: "Close video player",
   },
 };

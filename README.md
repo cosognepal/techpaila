@@ -110,3 +110,5 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
+
+For production SEO (canonical URLs, sitemap, social cards), set `NEXT_PUBLIC_SITE_URL` to your public app URL.

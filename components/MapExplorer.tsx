@@ -5,6 +5,7 @@ import { useCallback, useEffect, useState } from "react";
 import Controls from "@/components/Controls";
 import CourseVideos from "@/components/CourseVideos";
 import LanguageToggle from "@/components/LanguageToggle";
+import UsageGuide from "@/components/UsageGuide";
 import Schools from "@/components/Schools";
 import SplitPane from "@/components/SplitPane";
 import { useLocale } from "@/hooks/useLocale";
@@ -134,9 +135,13 @@ export default function MapExplorer() {
               <h1 className="site-title">
                 Tech<span className="site-title-accent">Paila</span>
               </h1>
+              <p className="site-tagline">{t("nav.siteTagline")}</p>
             </div>
           </div>
-          <LanguageToggle />
+          <div className="explorer-header-actions">
+            <UsageGuide visible={!fullscreen} />
+            <LanguageToggle />
+          </div>
         </header>
 
         <div className={`workspace${fullscreen ? " is-fullscreen" : ""}`}>

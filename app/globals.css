@@ -121,6 +121,13 @@ h6 {
   min-width: 0;
 }
 
+.explorer-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
 .language-toggle {
   display: inline-flex;
   flex-shrink: 0;
@@ -927,8 +934,203 @@ html[data-locale="ne"] .language-toggle-btn {
 
 /* Hide recommend widget in fullscreen */
 body[data-fullscreen="true"] .recommend-fab,
-body[data-fullscreen="true"] .recommend-widget {
+body[data-fullscreen="true"] .recommend-widget,
+body[data-fullscreen="true"] .usage-guide-welcome,
+body[data-fullscreen="true"] .usage-guide-panel,
+body[data-fullscreen="true"] .usage-guide-backdrop {
   display: none;
+}
+
+.usage-guide-header-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.65rem;
+  border: var(--brutal-border);
+  box-shadow: 3px 3px 0 var(--accent);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-display), var(--font-noto-devanagari), sans-serif;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.usage-guide-header-btn:hover {
+  background: var(--brand-wash);
+}
+
+.usage-guide-header-label {
+  display: inline;
+}
+
+.usage-guide-welcome {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  z-index: 9996;
+  max-width: min(22rem, calc(100vw - 2.5rem));
+  padding: 1rem 1.1rem 1rem 1rem;
+  background: var(--surface);
+  border: var(--brutal-border);
+  box-shadow: var(--brutal-shadow-brand);
+}
+
+.usage-guide-welcome,
+.usage-guide-panel {
+  position: fixed;
+}
+
+.usage-guide-welcome h2 {
+  margin: 0 2rem 0.5rem 0;
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+
+.usage-guide-welcome p {
+  margin: 0 0 0.85rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink-muted, #444);
+}
+
+.usage-guide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.usage-guide-primary {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border: var(--brutal-border);
+  box-shadow: 3px 3px 0 var(--accent);
+  background: var(--brand);
+  color: var(--surface);
+  font-weight: 800;
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+
+.usage-guide-primary-block {
+  display: block;
+  width: 100%;
+}
+
+.usage-guide-primary:hover {
+  filter: brightness(1.03);
+}
+
+.usage-guide-link {
+  margin: 0;
+  padding: 0.35rem 0.5rem;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.usage-guide-dismiss {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 2rem;
+  height: 2rem;
+  border: none;
+  background: transparent;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.usage-guide-panel {
+  top: 4.25rem;
+  right: 1rem;
+  z-index: 10001;
+  width: min(22rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 5.5rem);
+  overflow: auto;
+  padding: 0.85rem 1rem 1rem;
+  background: var(--surface);
+  border: var(--brutal-border);
+  box-shadow: var(--brutal-shadow-brand);
+}
+
+.usage-guide-panel-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.usage-guide-panel-header h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.25;
+  padding-right: 1.5rem;
+}
+
+.usage-guide-panel .usage-guide-dismiss {
+  position: static;
+  flex-shrink: 0;
+}
+
+.usage-guide-steps {
+  margin: 0 0 0.75rem;
+  padding-left: 1.15rem;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.usage-guide-steps li + li {
+  margin-top: 0.4rem;
+}
+
+.usage-guide-note {
+  margin: 0 0 0.85rem;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--ink-muted, #444);
+}
+
+.usage-guide-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  border: none;
+  background: rgba(0, 0, 0, 0.12);
+  cursor: default;
+}
+
+@media (max-width: 640px) {
+  .usage-guide-header-label {
+    display: none;
+  }
+
+  .usage-guide-welcome {
+    bottom: 4.8rem;
+    left: 1rem;
+    right: 1rem;
+    max-width: none;
+  }
+
+  .usage-guide-panel {
+    top: auto;
+    bottom: 1rem;
+    left: 1rem;
+    right: 1rem;
+    width: auto;
+    max-height: min(70vh, 28rem);
+  }
 }
 
 /* Recommend floating widget */
@@ -1401,5 +1603,78 @@ body[data-fullscreen="true"] .recommend-widget {
   .course-video-modal {
     padding: 0.75rem;
     box-shadow: 4px 4px 0 #2e2e2e;
+  }
+}
+
+/* Collapsible SEO footer — indexable, low visual weight */
+.site-seo-footer {
+  margin-top: auto;
+  padding: 0.75rem 1rem 1.25rem;
+  background: var(--paper);
+  border-top: 2px solid rgb(22 69 122 / 12%);
+}
+
+.site-seo-details {
+  max-width: 52rem;
+  margin: 0 auto;
+}
+
+.site-seo-summary {
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  list-style-position: outside;
+}
+
+.site-seo-summary::-webkit-details-marker {
+  color: var(--brand);
+}
+
+.site-seo-summary-sep {
+  margin: 0 0.35rem;
+}
+
+.site-seo-body {
+  margin-top: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.site-seo-heading {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  color: var(--brand);
+}
+
+.site-seo-body p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.site-seo-links {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.site-seo-links a {
+  color: var(--brand);
+}
+
+.site-seo-links a:hover {
+  text-decoration: underline;
+}
+
+html[data-locale="ne"] .site-seo-summary,
+html[data-locale="ne"] .site-seo-body {
+  font-family: var(--font-noto-devanagari), var(--font-sans), sans-serif;
+}
+
+@media (max-width: 720px) {
+  .site-tagline {
+    display: none;
   }
 }

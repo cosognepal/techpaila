@@ -8,6 +8,7 @@ export type Messages = {
     language: string;
     english: string;
     nepali: string;
+    siteTagline: string;
   };
   map: {
     loading: string;
@@ -85,6 +86,20 @@ export type Messages = {
     openPlaylist: string;
     close: string;
   };
+  guide: {
+    headerLabel: string;
+    welcomeTitle: string;
+    welcomeTeaser: string;
+    quickTips: string;
+    readFull: string;
+    dismiss: string;
+    panelTitle: string;
+    stepLocation: string;
+    stepMap: string;
+    stepSearch: string;
+    stepRecommend: string;
+    note: string;
+  };
 };
 
 export const en: Messages = {
@@ -97,6 +112,8 @@ export const en: Messages = {
     language: "Language",
     english: "EN",
     nepali: "ने",
+    siteTagline:
+      "Map of government technical & vocational schools in Nepal (grades 9–12)",
   },
   map: {
     loading: "Loading map…",
@@ -174,5 +191,23 @@ export const en: Messages = {
     playerTitle: "Technical education alumni video playlist",
     openPlaylist: "Open the full playlist on YouTube",
     close: "Close video player",
+  },
+  guide: {
+    headerLabel: "Guide",
+    welcomeTitle: "New to TechPaila?",
+    welcomeTeaser:
+      "Explore schools on the map—no account needed. Pick a province, filter by program, or use Find a School (bottom-right).",
+    quickTips: "Quick tips here",
+    readFull: "Read the full guide",
+    dismiss: "Close guide",
+    panelTitle: "How to use TechPaila",
+    stepLocation:
+      "Choose province, district, and municipality from the filters above the map.",
+    stepMap:
+      "Use Clean view for a simple map; turn on Show schools to see every campus on the map.",
+    stepSearch: "Search by school name or filter the list by program on the right.",
+    stepRecommend:
+      "Tap the magnifying glass (Find a School) for program suggestions near you.",
+    note: "Switch language anytime with EN / ने. More detail and troubleshooting are in the blog guide.",
   },
 };

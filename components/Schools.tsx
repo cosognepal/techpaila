@@ -16,7 +16,6 @@ import {
   municipalityLabel,
   provinceLabel,
 } from "@/lib/i18n/place-names";
-import { titleCaseDistrict } from "@/lib/map";
 
 type SchoolsProps = {
   provinceId: number | null;
@@ -196,8 +195,6 @@ export default function Schools({
   const provinceRecord =
     provinceId != null ? provinces.find((p) => p.id === provinceId) : null;
   const provinceName = provinceRecord?.name ?? null;
-  const districtTitle = districtName ? titleCaseDistrict(districtName) : null;
-
   const municipalityRecord = municipalityId
     ? municipalities.find((m) => m.id === municipalityId)
     : null;
@@ -205,7 +202,7 @@ export default function Schools({
 
   const schools = getSchools({
     provinceName,
-    districtTitle,
+    districtTitle: districtName,
     municipalityName,
     municipalityId,
     query,

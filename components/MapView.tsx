@@ -256,7 +256,8 @@ export default function MapView({
         if (school.lat == null || school.lng == null) return false;
         if (
           districtName &&
-          school.district.toUpperCase() !== districtName.toUpperCase()
+          school.district.toUpperCase().replace(/[-\s]+/g, " ") !==
+            districtName.toUpperCase().replace(/[-\s]+/g, " ")
         ) {
           return false;
         }
@@ -267,13 +268,16 @@ export default function MapView({
           );
           if (schoolDistrict?.properties?.PROVINCE !== provinceId) return false;
         }
-        if (
-          selectedMunicipalityName &&
-          school.municipality_id !== municipalityId &&
-          normalizeMunicipalityName(school.municipality_en) !==
-            normalizeMunicipalityName(selectedMunicipalityName)
-        ) {
-          return false;
+        if (municipalityId) {
+          if (school.municipality_id) {
+            if (school.municipality_id !== municipalityId) return false;
+          } else if (
+            !selectedMunicipalityName ||
+            normalizeMunicipalityName(school.municipality_en) !==
+              normalizeMunicipalityName(selectedMunicipalityName)
+          ) {
+            return false;
+          }
         }
         return true;
       },

@@ -12,7 +12,8 @@
       "plant_science"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "aamchowk-bhojpur"
   },
   {
     "id": "sch_002",
@@ -103,7 +104,8 @@
       "civil_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "chaubise-dhankuta"
   },
   {
     "id": "sch_007",
@@ -176,7 +178,8 @@
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
     "ward": null,
-    "google_maps_link": "https://maps.app.goo.gl/EEXGwv7gsDoToXZ6A"
+    "google_maps_link": "https://maps.app.goo.gl/EEXGwv7gsDoToXZ6A",
+    "municipality_id": "sandakpur-ilam"
   },
   {
     "id": "sch_011",
@@ -627,7 +630,7 @@
     "google_maps_link": "https://maps.app.goo.gl/bCf5Q1CtrWJqwFGo9",
     "lat": 26.612164804326127,
     "lng": 87.3086182073811,
-    "municipality_id": "budhiganga-morang"
+    "municipality_id": "gramthan-morang"
   },
   {
     "id": "sch_035",
@@ -1119,7 +1122,7 @@
     "google_maps_link": "https://maps.app.goo.gl/PDFTF2dT49ASeYga7",
     "lat": 27.351082606297467,
     "lng": 87.53440885411528,
-    "municipality_id": "maiwakhola-taplejung"
+    "municipality_id": "mikwakhola-taplejung"
   },
   {
     "id": "sch_061",
@@ -1359,7 +1362,8 @@
       "animal_science"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "kaliya-bara"
   },
   {
     "id": "sch_074",
@@ -1394,7 +1398,8 @@
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
     "ward": null,
-    "google_maps_link": "https://maps.app.goo.gl/rMfNeGttEUHYBA3x8"
+    "google_maps_link": "https://maps.app.goo.gl/rMfNeGttEUHYBA3x8",
+    "municipality_id": "kamala -siddhidatri-dhan"
   },
   {
     "id": "sch_076",
@@ -1429,7 +1434,7 @@
     "google_maps_link": "https://maps.app.goo.gl/dhgY2vkELJG6gNVg8",
     "lat": 26.69871623068668,
     "lng": 85.90794525073927,
-    "municipality_id": "janakpur-dhanusa"
+    "municipality_id": "mithila -bihari-dhanusa"
   },
   {
     "id": "sch_078",
@@ -1448,7 +1453,7 @@
     "google_maps_link": "https://maps.app.goo.gl/GMs2QMwutjBJvRmZ6",
     "lat": 26.862110180909344,
     "lng": 86.00407233182406,
-    "municipality_id": "chhireshwornath-dhanusa"
+    "municipality_id": "dhanusadham-dhanusa"
   },
   {
     "id": "sch_079",
@@ -1467,7 +1472,7 @@
     "google_maps_link": "https://maps.app.goo.gl/Mn27i5wfkMj9iptZ6",
     "lat": 26.691867474111774,
     "lng": 86.06532206800239,
-    "municipality_id": "bideha-dhanusa"
+    "municipality_id": "sahidnagar-dhanusa"
   },
   {
     "id": "sch_080",
@@ -1505,7 +1510,7 @@
     "google_maps_link": "https://maps.app.goo.gl/dz7bEin7zMomqZB37",
     "lat": 26.794352715437427,
     "lng": 85.95267060399964,
-    "municipality_id": "lakshminiya-dhanusa"
+    "municipality_id": "nagarain-dhanusa"
   },
   {
     "id": "sch_082",
@@ -1520,7 +1525,8 @@
       "civil_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "janaknandani-dhanusa"
   },
   {
     "id": "sch_083",
@@ -1558,7 +1564,7 @@
     "google_maps_link": "https://maps.app.goo.gl/rZz8mB97NvrSQc3D9",
     "lat": 26.96461180979855,
     "lng": 85.92269895562315,
-    "municipality_id": "bateshwor-dhanusa"
+    "municipality_id": "mithila-dhanusa"
   },
   {
     "id": "sch_085",
@@ -1650,7 +1656,7 @@
     "google_maps_link": "https://maps.app.goo.gl/vt1LQVnCrFhzJJEFA",
     "lat": 26.637960463246387,
     "lng": 85.83040370594902,
-    "municipality_id": "matihani-mahottari"
+    "municipality_id": "jaleswor-mahottari"
   },
   {
     "id": "sch_090",
@@ -1665,7 +1671,8 @@
       "electrical_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "ekdanra-mahottari"
   },
   {
     "id": "sch_091",
@@ -1832,8 +1839,7 @@
     "ward": null,
     "google_maps_link": "https://maps.app.goo.gl/RMqymgKmmKujJQLN7",
     "lat": 27.321925375288235,
-    "lng": 84.65414013726958,
-    "municipality_id": "subarnapur-parsa"
+    "lng": 84.65414013726958
   },
   {
     "id": "sch_100",
@@ -1851,8 +1857,7 @@
     "ward": null,
     "google_maps_link": "https://maps.app.goo.gl/bAtPVNjEZSXvkLAJA",
     "lat": 27.067052912576546,
-    "lng": 84.74630539229089,
-    "municipality_id": "pokhariya-parsa"
+    "lng": 84.74630539229089
   },
   {
     "id": "sch_101",
@@ -1890,7 +1895,7 @@
     "google_maps_link": "https://maps.app.goo.gl/oUzqMVDwvUxvcEZ29",
     "lat": 26.782380565118018,
     "lng": 85.29142666737323,
-    "municipality_id": "gaur-rautahat"
+    "municipality_id": "maulapur-rautahat"
   },
   {
     "id": "sch_103",
@@ -1963,7 +1968,7 @@
     "google_maps_link": "https://maps.app.goo.gl/LGxKDUn6akbQGuqN7",
     "lat": 26.941813323998243,
     "lng": 85.31925654113101,
-    "municipality_id": "garuda-rautahat"
+    "municipality_id": "dawahi -gonahi-rautahat"
   },
   {
     "id": "sch_107",
@@ -2087,7 +2092,8 @@
       "civil_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "krishna -sawaran-saptari"
   },
   {
     "id": "sch_114",
@@ -2159,7 +2165,8 @@
       "plant_science"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "gaudeta-sarlahi"
   },
   {
     "id": "sch_118",
@@ -2178,7 +2185,7 @@
     "google_maps_link": "https://maps.app.goo.gl/hudH929MVmi315pFA",
     "lat": 26.92248056066751,
     "lng": 85.68235123681178,
-    "municipality_id": "ishworpur-sarlahi"
+    "municipality_id": "haripurwa-sarlahi"
   },
   {
     "id": "sch_119",
@@ -2270,7 +2277,7 @@
     "google_maps_link": "https://maps.app.goo.gl/JWKxR3XZrAri74MaA",
     "lat": 26.70378683175785,
     "lng": 86.4196594598911,
-    "municipality_id": "laxmi -patari-siraha"
+    "municipality_id": "aurahi-siraha"
   },
   {
     "id": "sch_124",
@@ -2447,7 +2454,8 @@
       "civil_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "nawarajpur-siraha"
   },
   {
     "id": "sch_134",
@@ -2551,7 +2559,8 @@
       "plant_science"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "kohalpur-banke"
   },
   {
     "id": "sch_140",
@@ -2586,7 +2595,7 @@
     "google_maps_link": "https://maps.app.goo.gl/C36EsagcZgwh9f5U7",
     "lat": 28.455013323749412,
     "lng": 81.32946220607442,
-    "municipality_id": "bardiya-bardiya"
+    "municipality_id": "thakurbaba-bardiya"
   },
   {
     "id": "sch_142",
@@ -2620,7 +2629,8 @@
       "computer_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "bansagadhi-bardiya"
   },
   {
     "id": "sch_144",
@@ -2654,7 +2664,8 @@
       "plant_science"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "rapti-dang"
   },
   {
     "id": "sch_146",
@@ -2756,7 +2767,7 @@
     "google_maps_link": "https://maps.app.goo.gl/PFR6DkxzZ25wYonU7",
     "lat": 28.181177904023176,
     "lng": 82.21140737813137,
-    "municipality_id": "shantinagar-dang"
+    "municipality_id": "babai-dang"
   },
   {
     "id": "sch_152",
@@ -2810,7 +2821,7 @@
     "google_maps_link": "https://maps.app.goo.gl/rGzLQLTNzdEvST1XA",
     "lat": 28.137037825844757,
     "lng": 82.20940041929863,
-    "municipality_id": "shantinagar-dang"
+    "municipality_id": "dangisharan-dang"
   },
   {
     "id": "sch_155",
@@ -2905,7 +2916,7 @@
     "google_maps_link": "https://maps.app.goo.gl/vFogcZSh3SNREbK89",
     "lat": 28.148758793562344,
     "lng": 83.19501978915642,
-    "municipality_id": "isma-gulmi"
+    "municipality_id": "madane-gulmi"
   },
   {
     "id": "sch_160",
@@ -2962,7 +2973,7 @@
     "google_maps_link": "https://maps.app.goo.gl/M15D78T3TvSp3Hwz7",
     "lat": 28.212606520696774,
     "lng": 83.24223090606046,
-    "municipality_id": "musikot-gulmi"
+    "municipality_id": "ruru-gulmi"
   },
   {
     "id": "sch_163",
@@ -2997,7 +3008,7 @@
     "google_maps_link": "https://maps.app.goo.gl/TQGGw5gfo6YNrojs5",
     "lat": 28.144962399044406,
     "lng": 83.12842925356546,
-    "municipality_id": "dhurkot-gulmi"
+    "municipality_id": "isma-gulmi"
   },
   {
     "id": "sch_165",
@@ -3168,7 +3179,7 @@
     "google_maps_link": "https://maps.app.goo.gl/QdcMVpd8iz5WSq7bA",
     "lat": 27.49007007751535,
     "lng": 83.67921520729097,
-    "municipality_id": "palhinandan-nawalparasi"
+    "municipality_id": "ramgram-nawalparasi"
   },
   {
     "id": "sch_174",
@@ -3257,7 +3268,7 @@
     "google_maps_link": "https://maps.app.goo.gl/AcyTi28aCsnYZjRN8",
     "lat": 27.828561691557276,
     "lng": 83.58295404558031,
-    "municipality_id": "bagnaskali-palpa"
+    "municipality_id": "tansen-palpa"
   },
   {
     "id": "sch_179",
@@ -3551,8 +3562,7 @@
     "ward": null,
     "google_maps_link": "https://maps.app.goo.gl/YmKEH5KYVH5aTD6H6",
     "lat": 28.26739073084649,
-    "lng": 82.73172372804918,
-    "municipality_id": "suwarnabati-rolpa"
+    "lng": 82.73172372804918
   },
   {
     "id": "sch_195",
@@ -3626,7 +3636,7 @@
     "google_maps_link": "https://maps.app.goo.gl/sztZkhnztYMumVud8",
     "lat": 27.53555845148374,
     "lng": 83.53710674357185,
-    "municipality_id": "omsatiya-rupandehi"
+    "municipality_id": "rohini-rupandehi"
   },
   {
     "id": "sch_199",
@@ -3858,7 +3868,7 @@
     "google_maps_link": "https://maps.app.goo.gl/QDvjd9XbuxKtQtBZ7",
     "lat": 29.28961714603972,
     "lng": 82.12380004180172,
-    "municipality_id": "chandannath-jumla"
+    "municipality_id": "hima-jumla"
   },
   {
     "id": "sch_212",
@@ -3949,7 +3959,8 @@
       "computer_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "tribeni-salyan"
   },
   {
     "id": "sch_217",
@@ -3968,7 +3979,7 @@
     "google_maps_link": "https://maps.app.goo.gl/XbCgSCzkEJijf43S6",
     "lat": 28.44484582431485,
     "lng": 82.20580675195895,
-    "municipality_id": "dhorchaur-salyan"
+    "municipality_id": "kumakh -malika-salyan"
   },
   {
     "id": "sch_218",
@@ -4000,7 +4011,8 @@
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
     "ward": null,
-    "google_maps_link": "https://maps.app.goo.gl/1GPffhVHMnqTaiMY9"
+    "google_maps_link": "https://maps.app.goo.gl/1GPffhVHMnqTaiMY9",
+    "municipality_id": "kumakh -malika-salyan"
   },
   {
     "id": "sch_220",
@@ -4038,7 +4050,7 @@
     "google_maps_link": "https://maps.app.goo.gl/4HnzYVdAjGpJNsuPA",
     "lat": 29.537619202303574,
     "lng": 80.72557746813256,
-    "municipality_id": "purchaudi-baitadi"
+    "municipality_id": "pancheswar-baitadi"
   },
   {
     "id": "sch_222",
@@ -4076,7 +4088,7 @@
     "google_maps_link": "https://maps.app.goo.gl/phcxCZgMJLnfxuhd7",
     "lat": 29.4932612079471,
     "lng": 80.42060002042237,
-    "municipality_id": "dasarathchand-baitadi"
+    "municipality_id": "dilasaini-baitadi"
   },
   {
     "id": "sch_224",
@@ -4258,7 +4270,7 @@
     "google_maps_link": "https://maps.app.goo.gl/soiTZXLwbzMXnKPcA",
     "lat": 28.500237937176674,
     "lng": 81.11320842184307,
-    "municipality_id": "tikapur-kailali"
+    "municipality_id": "kailari-kailali"
   },
   {
     "id": "sch_234",
@@ -4312,8 +4324,7 @@
     "ward": 4,
     "google_maps_link": "https://maps.app.goo.gl/qtJ1dcpNHGtesnXB9",
     "lat": 28.613621872015063,
-    "lng": 81.11714365210108,
-    "municipality_id": "karnali-kailali"
+    "lng": 81.11714365210108
   },
   {
     "id": "sch_237",
@@ -4567,7 +4578,7 @@
     "google_maps_link": "https://maps.app.goo.gl/84XGXKBjY53yUVUg8",
     "lat": 27.0813172898133,
     "lng": 87.71892578466615,
-    "municipality_id": "galgunanda-panchthar"
+    "municipality_id": "kummayak-panchthar"
   },
   {
     "id": "sch_251",
@@ -4677,7 +4688,8 @@
       "animal_science"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "bideha-dhanusa"
   },
   {
     "id": "sch_257",
@@ -4733,8 +4745,7 @@
     "ward": null,
     "google_maps_link": "https://maps.app.goo.gl/SgC958S9hr2RZxUt8",
     "lat": 26.76490004365861,
-    "lng": 85.30579086367378,
-    "municipality_id": "gaur-rautahat"
+    "lng": 85.30579086367378
   },
   {
     "id": "sch_260",
@@ -4861,7 +4872,7 @@
     "google_maps_link": "https://maps.app.goo.gl/8Bt6n51j7oXGUifj8",
     "lat": 28.201576178083176,
     "lng": 81.64434896686447,
-    "municipality_id": "kohalpur-banke"
+    "municipality_id": "khajura-banke"
   },
   {
     "id": "sch_267",
@@ -5006,7 +5017,8 @@
       "computer_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "shivraj-kapilbastu"
   },
   {
     "id": "sch_275",
@@ -5299,7 +5311,8 @@
       "civil_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "chandannath-jumla"
   },
   {
     "id": "sch_291",
@@ -5315,7 +5328,8 @@
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
     "ward": null,
-    "google_maps_link": "https://maps.app.goo.gl/XxE8zkQr7W99Vr2z5"
+    "google_maps_link": "https://maps.app.goo.gl/XxE8zkQr7W99Vr2z5",
+    "municipality_id": "sanni -tribeni-kalikot"
   },
   {
     "id": "sch_292",
@@ -5372,7 +5386,7 @@
     "google_maps_link": "https://maps.app.goo.gl/CVvtn1mtWsPymPn97",
     "lat": 28.585101081062003,
     "lng": 81.62814977298356,
-    "municipality_id": "birendranagar-surkhet"
+    "municipality_id": "gurbhakot-surkhet"
   },
   {
     "id": "sch_295",
@@ -5461,7 +5475,8 @@
       "plant_science"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "sanphebagar-achham"
   },
   {
     "id": "sch_300",
@@ -5480,7 +5495,7 @@
     "google_maps_link": "https://maps.app.goo.gl/gNAErRVuD8QFYvro9",
     "lat": 29.521370009729768,
     "lng": 80.48585251591417,
-    "municipality_id": "dasarathchand-baitadi"
+    "municipality_id": "melauli-baitadi"
   },
   {
     "id": "sch_301",
@@ -5515,7 +5530,8 @@
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
     "ward": null,
-    "google_maps_link": "https://maps.app.goo.gl/mbmMsKY9hkPCpcj5A"
+    "google_maps_link": "https://maps.app.goo.gl/mbmMsKY9hkPCpcj5A",
+    "municipality_id": "jayaprithivi-bajhang"
   },
   {
     "id": "sch_303",
@@ -5530,7 +5546,8 @@
       "computer_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "kedarseu-bajhang"
   },
   {
     "id": "sch_304",
@@ -5606,7 +5623,7 @@
     "google_maps_link": "https://maps.app.goo.gl/SHQqSTe5haeKJeJJ6",
     "lat": 29.901475027244967,
     "lng": 80.74964100951222,
-    "municipality_id": "apihimal-darchula"
+    "municipality_id": "malikarjun-darchula"
   },
   {
     "id": "sch_308",
@@ -5625,7 +5642,7 @@
     "google_maps_link": "https://maps.app.goo.gl/kvJ63GvPGK3Fmi7V9",
     "lat": 29.93199995625375,
     "lng": 80.8711391994142,
-    "municipality_id": "apihimal-darchula"
+    "municipality_id": "dunhu-darchula"
   },
   {
     "id": "sch_309",
@@ -5698,7 +5715,7 @@
     "google_maps_link": "https://maps.app.goo.gl/fdahgeeSzLjvYi5JA",
     "lat": 28.607273583029166,
     "lng": 81.06661178075278,
-    "municipality_id": "karnali-kailali"
+    "municipality_id": "joshipur-kailali"
   },
   {
     "id": "sch_313",
@@ -5793,7 +5810,7 @@
     "google_maps_link": "https://maps.app.goo.gl/dyzvEDB38weHByBz6",
     "lat": 28.89072443473597,
     "lng": 80.10869330199912,
-    "municipality_id": "suklaphat-kanchanpur"
+    "municipality_id": "mahakali-kanchanpur"
   },
   {
     "id": "sch_318",
@@ -5812,7 +5829,7 @@
     "google_maps_link": "https://maps.app.goo.gl/eDVdGF7T7BKzoAEG6",
     "lat": 28.676913190539377,
     "lng": 80.42967201841779,
-    "municipality_id": "punarbas-kanchanpur"
+    "municipality_id": "belauri-kanchanpur"
   },
   {
     "id": "sch_319",
@@ -6052,7 +6069,7 @@
     "google_maps_link": "https://maps.app.goo.gl/6MxJDT9hB9VW1guk9",
     "lat": 28.054413490967576,
     "lng": 84.48853794653593,
-    "municipality_id": "palungtar-gorkha"
+    "municipality_id": "aarughat-gorkha"
   },
   {
     "id": "sch_332",
@@ -6166,7 +6183,7 @@
     "google_maps_link": "https://maps.app.goo.gl/NNNcXXFFq75Bfjkn8",
     "lat": 28.26184435133744,
     "lng": 84.3744432701947,
-    "municipality_id": "marsyangdi -gaunpalika-l"
+    "municipality_id": "besishahar-lamjung"
   },
   {
     "id": "sch_338",
@@ -6455,7 +6472,8 @@
       "plant_science"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "falebas-parbat"
   },
   {
     "id": "sch_354",
@@ -6692,7 +6710,8 @@
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
     "ward": null,
-    "google_maps_link": "https://maps.app.goo.gl/PnVZL1LdW1gYmMzm8"
+    "google_maps_link": "https://maps.app.goo.gl/PnVZL1LdW1gYmMzm8",
+    "municipality_id": "ichchhyakamana-chitwan"
   },
   {
     "id": "sch_367",
@@ -7032,7 +7051,7 @@
     "google_maps_link": "https://maps.app.goo.gl/djBxMnWr3mAsr7vr8",
     "lat": 27.703130437766298,
     "lng": 85.2828440826237,
-    "municipality_id": "nagarjun-kathmandu"
+    "municipality_id": "kathmandu-kathmandu"
   },
   {
     "id": "sch_385",
@@ -7350,7 +7369,7 @@
     "google_maps_link": "https://maps.app.goo.gl/psQ41FLFb95AJUqFA",
     "lat": 27.50882991087215,
     "lng": 85.37894389181317,
-    "municipality_id": "mahankal-lalitpur"
+    "municipality_id": "bagmati-lalitpur"
   },
   {
     "id": "sch_402",
@@ -7518,7 +7537,7 @@
     "google_maps_link": "https://maps.app.goo.gl/7rXyK51ffUBWab5n8",
     "lat": 27.403775598240294,
     "lng": 85.08155822338581,
-    "municipality_id": "hetauda-makwanpur"
+    "municipality_id": "makwanpurgadhi-makwanpur"
   },
   {
     "id": "sch_411",
@@ -7556,7 +7575,7 @@
     "google_maps_link": "https://maps.app.goo.gl/zpNA96cxAQi86fVe6",
     "lat": 27.88375704086165,
     "lng": 85.16050163333031,
-    "municipality_id": "belkotgadhi-nuwakot"
+    "municipality_id": "bidur-nuwakot"
   },
   {
     "id": "sch_413",
@@ -7575,7 +7594,7 @@
     "google_maps_link": "https://maps.app.goo.gl/12Rj4E5VoYy4RXCV8",
     "lat": 27.86299725314405,
     "lng": 85.39909085382517,
-    "municipality_id": "shivapuri-nuwakot"
+    "municipality_id": "likhu-nuwakot"
   },
   {
     "id": "sch_414",
@@ -7683,7 +7702,8 @@
       "civil_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "doraamba-ramechhap"
   },
   {
     "id": "sch_420",
@@ -7702,7 +7722,7 @@
     "google_maps_link": "https://maps.app.goo.gl/cix3HzqPzDDp5v8y9",
     "lat": 27.46755822856233,
     "lng": 86.11335913117102,
-    "municipality_id": "manthali-ramechhap"
+    "municipality_id": "likhu-ramechhap"
   },
   {
     "id": "sch_421",
@@ -7778,7 +7798,7 @@
     "google_maps_link": "https://maps.app.goo.gl/Q1WzHy9CMrcGxnWw8",
     "lat": 27.089293440523566,
     "lng": 86.07646113305184,
-    "municipality_id": "dudhouli-sindhuli"
+    "municipality_id": "kamalamai-sindhuli"
   },
   {
     "id": "sch_425",
@@ -7873,7 +7893,7 @@
     "google_maps_link": "https://maps.app.goo.gl/YYs1viB5bp5tsRnB9",
     "lat": 27.68770830126181,
     "lng": 85.76017856370278,
-    "municipality_id": "sunkoshi-sindhupalchowk"
+    "municipality_id": "chautara -sangachokgadhi"
   },
   {
     "id": "sch_430",
@@ -7892,7 +7912,7 @@
     "google_maps_link": "https://maps.app.goo.gl/FqgwoK4LBcLmghXJ7",
     "lat": 27.806587369599885,
     "lng": 85.77391579088432,
-    "municipality_id": "balefi-sindhupalchowk"
+    "municipality_id": "chautara -sangachokgadhi"
   },
   {
     "id": "sch_431",
@@ -8000,7 +8020,7 @@
     "google_maps_link": "https://maps.app.goo.gl/EJBbTbqnWmaKeWqf8",
     "lat": 27.157305006791624,
     "lng": 87.13944785388993,
-    "municipality_id": "pauwadungma-bhojpur"
+    "municipality_id": "ramprasad -rai-bhojpur"
   },
   {
     "id": "sch_437",
@@ -8037,8 +8057,7 @@
     "ward": null,
     "google_maps_link": "https://maps.app.goo.gl/eT6u363iC5CN4Cz57",
     "lat": 27.091413433296772,
-    "lng": 86.6733663326505,
-    "municipality_id": "sunkoshi-udayapur"
+    "lng": 86.6733663326505
   },
   {
     "id": "sch_439",
@@ -8111,7 +8130,7 @@
     "google_maps_link": "https://maps.app.goo.gl/SjK3UbiaBJHMq13Q8",
     "lat": 26.88625119841694,
     "lng": 87.45440200496527,
-    "municipality_id": "chaubise-dhankuta"
+    "municipality_id": "sagurigadhi-dhankuta"
   },
   {
     "id": "sch_443",
@@ -8180,7 +8199,8 @@
       "civil_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "balwa-mahottari"
   },
   {
     "id": "sch_447",
@@ -8308,7 +8328,7 @@
     "google_maps_link": "https://maps.app.goo.gl/sA8WBinbQcpzctMe7",
     "lat": 27.773634439001935,
     "lng": 86.17423818371597,
-    "municipality_id": "bigu-dolakha"
+    "municipality_id": "gaurishankar-dolakha"
   },
   {
     "id": "sch_454",
@@ -8561,8 +8581,7 @@
     "ward": null,
     "google_maps_link": "https://maps.app.goo.gl/LatzfPoqLRmwuBEQ7",
     "lat": 28.515223022387286,
-    "lng": 82.4427667888841,
-    "municipality_id": "sukidaha-rolpa"
+    "lng": 82.4427667888841
   },
   {
     "id": "sch_468",
@@ -8619,7 +8638,7 @@
     "google_maps_link": "https://maps.app.goo.gl/NjSxuWTnMiCtomEV7",
     "lat": 28.86337884831832,
     "lng": 83.1942391059157,
-    "municipality_id": "chharka -tangsong-dolpa"
+    "municipality_id": "kaike-dolpa"
   },
   {
     "id": "sch_471",
@@ -8657,7 +8676,7 @@
     "google_maps_link": "https://maps.app.goo.gl/XB1oQkhNAmBe4KYq7",
     "lat": 29.322259323224667,
     "lng": 80.60965142329535,
-    "municipality_id": "amargadhi-dadeldhura"
+    "municipality_id": "nawadurga-dadeldhura"
   },
   {
     "id": "sch_473",
@@ -8692,7 +8711,8 @@
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
     "ward": null,
-    "google_maps_link": "https://maps.app.goo.gl/jQRmeC5pPewPREuR8"
+    "google_maps_link": "https://maps.app.goo.gl/jQRmeC5pPewPREuR8",
+    "municipality_id": "khaptachhanna-bajhang"
   },
   {
     "id": "sch_475",
@@ -8711,7 +8731,7 @@
     "google_maps_link": "https://maps.app.goo.gl/veyrPhk13jH3soZm9",
     "lat": 29.26050141575825,
     "lng": 80.70164841111583,
-    "municipality_id": "ganyapadhura-dadeldhura"
+    "municipality_id": "bhageshwar-dadeldhura"
   },
   {
     "id": "sch_476",
@@ -8749,7 +8769,7 @@
     "google_maps_link": "https://maps.app.goo.gl/A5TKJZ2pUJHtQBB86",
     "lat": 29.437048728287948,
     "lng": 81.41780981315081,
-    "municipality_id": "badimalika-bajura"
+    "municipality_id": "chhededaha-bajura"
   },
   {
     "id": "sch_478",
@@ -8951,7 +8971,8 @@
       "civil_engineering"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": 3
+    "ward": 3,
+    "municipality_id": "falelung-panchthar"
   },
   {
     "id": "sch_489",
@@ -9072,7 +9093,8 @@
       "plant_science"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": 15
+    "ward": 15,
+    "municipality_id": "ishworpur-sarlahi"
   },
   {
     "id": "sch_496",
@@ -9165,7 +9187,7 @@
     "google_maps_link": "https://maps.app.goo.gl/RUQmbcrTrhnCnkZf6",
     "lat": 28.078354978055415,
     "lng": 81.62681352876119,
-    "municipality_id": "nepalganj-banke"
+    "municipality_id": "janaki-banke"
   },
   {
     "id": "sch_501",
@@ -9289,7 +9311,8 @@
       "animal_science"
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
-    "ward": null
+    "ward": null,
+    "municipality_id": "aathrai -tribeni-tapleju"
   },
   {
     "id": "sch_508",
@@ -9586,7 +9609,8 @@
     ],
     "source": "प्राविधिक धार सञ्चालन अनुदान प्राप्त विद्यालयको नामावली, कार्यक्रम कार्यान्वयन पुस्तिका २०७९/८०, अनुसूची ११ (शिक्षा तथा मानव स्रोत विकास केन्द्र)",
     "ward": null,
-    "google_maps_link": "https://maps.app.goo.gl/BHfi4JCRrLj3ZLueA"
+    "google_maps_link": "https://maps.app.goo.gl/BHfi4JCRrLj3ZLueA",
+    "municipality_id": "sitaganga-arghakhanchi"
   },
   {
     "id": "sch_525",
@@ -9642,7 +9666,8 @@
     "ward": null,
     "google_maps_link": "https://maps.app.goo.gl/8X3KqFxHS5iNd42Z6",
     "lat": 28.69890747765682,
-    "lng": 82.23467449698643
+    "lng": 82.23467449698643,
+    "municipality_id": "barekot -gaunpalika-jaja"
   },
   {
     "id": "sch_528",

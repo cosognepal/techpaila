@@ -1,7 +1,6 @@
 # TechPaila
 
-Interactive map of Nepal for finding government technical and vocational secondary schools. 
-App link: https://nodejs-134-3000.sea1.zerops.app/
+Interactive map of Nepal for finding government technical and vocational secondary schools.
 
 ---
 

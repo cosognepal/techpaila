@@ -45,6 +45,26 @@ export type School = {
 
 export const schools: School[] = schoolsData as School[];
 
+function normalizeProvince(name: string): string {
+  const value = name.trim().toLowerCase();
+  if (value === "madesh" || value === "madhesh") return "madhesh";
+  return value;
+}
+
+function normalizeDistrict(name: string): string {
+  return name.trim().toLowerCase().replace(/[-\s]+/g, " ");
+}
+
+function normalizeMunicipality(name: string): string {
+  return name
+    .toLowerCase()
+    .replace(
+      /\s*(rural municipality|municipality|sub[- ]metropolitan city|metropolitan city)\s*$/i,
+      "",
+    )
+    .replace(/[^a-z0-9]/g, "");
+}
+
 export type SchoolFilter = {
   provinceName?: string | null;
   districtTitle?: string | null;
@@ -69,22 +89,24 @@ export function getSchools(filter: SchoolFilter = {}): School[] {
   let list = schools;
 
   if (provinceName) {
-    list = list.filter(
-      (s) => s.province.toLowerCase() === provinceName.toLowerCase(),
-    );
+    const province = normalizeProvince(provinceName);
+    list = list.filter((s) => normalizeProvince(s.province) === province);
   }
   if (districtTitle) {
-    list = list.filter(
-      (s) => s.district.toLowerCase() === districtTitle.toLowerCase(),
-    );
+    const district = normalizeDistrict(districtTitle);
+    list = list.filter((s) => normalizeDistrict(s.district) === district);
   }
-  if (municipalityName) {
-    const mLower = municipalityName.toLowerCase();
-    list = list.filter(
-      (s) =>
-        (municipalityId != null && s.municipality_id === municipalityId) ||
-        s.municipality_en.toLowerCase().includes(mLower),
-    );
+  if (municipalityId || municipalityName) {
+    const selectedName = municipalityName
+      ? normalizeMunicipality(municipalityName)
+      : "";
+    list = list.filter((s) => {
+      if (municipalityId && s.municipality_id === municipalityId) return true;
+      if (!s.municipality_id && selectedName) {
+        return normalizeMunicipality(s.municipality_en) === selectedName;
+      }
+      return false;
+    });
   }
   if (program) {
     list = list.filter((s) => s.programs.includes(program));
